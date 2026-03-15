@@ -1,24 +1,15 @@
-import { useNavigate } from "react-router-dom";
+function Dashboard(){
 
-function Dashboard() {
+return(
 
-  const navigate = useNavigate();
+<div style={{color:"white",textAlign:"center",marginTop:"100px"}}>
 
-  const logout = () => {
-    navigate("/");
-  };
+<h1>Welcome to Dashboard</h1>
 
-  return (
-    <div>
+</div>
 
-      <h1>Welcome to Dashboard</h1>
+);
 
-      <button onClick={logout}>
-        Logout
-      </button>
-
-    </div>
-  );
 }
 
 export default Dashboard;

@@ -1,22 +1,29 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Login from "./components/Login";
 import Register from "./components/Register";
 import Dashboard from "./components/Dashboard";
+import VerifyOTP from "./VerifyOTP";
 
 function App() {
-  return (
-    <Router>
-      <Routes>
 
-        <Route path="/" element={<Login />} />
+return (
 
-        <Route path="/register" element={<Register />} />
+<BrowserRouter>
 
-        <Route path="/dashboard" element={<Dashboard />} />
+<Routes>
 
-      </Routes>
-    </Router>
-  );
+<Route path="/" element={<Login />} />
+<Route path="/register" element={<Register />} />
+<Route path="/verify-otp" element={<VerifyOTP />} />
+<Route path="/dashboard" element={<Dashboard />} />
+
+</Routes>
+
+</BrowserRouter>
+
+);
+
 }
 
 export default App;
